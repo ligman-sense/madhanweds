@@ -49,7 +49,7 @@ const I18N = {
       reception: {
         title: 'Marriage Reception: M. Madhan Kumar & M. Keerthi',
         description:
-          'Marriage Reception on Wednesday, 17th February 2027 from 6:35 PM to 7:35 PM at Balaji Mahal, Chinnalapatti.',
+          'Marriage Reception on Wednesday, 17th February 2027 from 6:35 PM to 7:35 PM at Balaji Mahal, Chinnalapatti. Directions: https://maps.app.goo.gl/CXTYkPWpJpTUpGNG8',
         location:
           'Balaji Mahal, 7WP7+CWM, Kamarajar Salai, Chinnalapatti, Tamil Nadu 624301',
         startUtc: '20270217T130500Z', // 17 Feb 2027 18:35 IST
@@ -69,7 +69,7 @@ const I18N = {
       feast: {
         title: 'Wedding Celebrations & Feast: M. Madhan Kumar & M. Keerthi',
         description:
-          'Celebrations and wedding feast following the temple Muhurtham at Balaji Mahal.',
+          'Celebrations and wedding feast following the temple Muhurtham at Balaji Mahal. Directions: https://maps.app.goo.gl/CXTYkPWpJpTUpGNG8',
         location:
           'Balaji Mahal, 7WP7+CWM, Kamarajar Salai, Chinnalapatti, Tamil Nadu 624301',
         startUtc: '20270218T003000Z', // 18 Feb 2027 06:00 IST
@@ -108,7 +108,7 @@ const I18N = {
       reception: {
         title: 'திருமண வரவேற்பு: எம். மதன்குமார் & எம். கீர்த்தி',
         description:
-          'புதன்கிழமை, 17 பிப்ரவரி 2027, மாலை 6:35 முதல் 7:35 வரை பாலாஜி மஹாலில் நடைபெறும் திருமண வரவேற்பு.',
+          'புதன்கிழமை, 17 பிப்ரவரி 2027, மாலை 6:35 முதல் 7:35 வரை பாலாஜி மஹாலில் நடைபெறும் திருமண வரவேற்பு. வழித்தடம்: https://maps.app.goo.gl/CXTYkPWpJpTUpGNG8',
         location:
           'பாலாஜி மஹால், 7WP7+CWM, காமராஜர் சாலை, சின்னாளப்பட்டி, தமிழ்நாடு 624301',
         startUtc: '20270217T130500Z',
@@ -128,7 +128,7 @@ const I18N = {
       feast: {
         title: 'மற்ற வைபவங்கள் & மணவிருந்து: எம். மதன்குமார் & எம். கீர்த்தி',
         description:
-          'திருக்கோயில் முகூர்த்தத்தைத் தொடர்ந்து பாலாஜி மஹாலில் நடைபெறும் மற்ற வைபவங்கள் & விருந்து.',
+          'திருக்கோயில் முகூர்த்தத்தைத் தொடர்ந்து பாலாஜி மஹாலில் நடைபெறும் மற்ற வைபவங்கள் & விருந்து. வழித்தடம்: https://maps.app.goo.gl/CXTYkPWpJpTUpGNG8',
         location:
           'பாலாஜி மஹால், 7WP7+CWM, காமராஜர் சாலை, சின்னாளப்பட்டி, தமிழ்நாடு 624301',
         startUtc: '20270218T003000Z',
